@@ -1,0 +1,121 @@
+[
+    {
+        "id": 1,
+        "image": "/Images/product-1-1.webp",
+        "secondImage": "/Images/product-1-2.webp",
+        "productname": "Shield Conditioner",
+        "price": "$27.00"
+        
+    },
+    {
+        "id": 2,
+        "image": "/Images/product-2-1.webp",
+        "secondImage": "/Images/product-2-2.webp",
+        "productname": "Shield Conditioner",
+        "price": "$27.00",
+        
+        "oldprice": ""
+    },
+    {
+        "id": 3,
+        "image": "/Images/product-3-1.webp",
+        "secondImage": "/Images/product-3-2.webp",
+        "productname": "Shield Conditioner",
+        "price": "$27.00",
+        
+        "oldprice": ""
+    },
+    {
+        "id": 4,
+        "image": "/Images/product-4-1.webp",
+        "secondImage": "/Images/product-4-2.webp",
+        "productname": "Shield Conditioner",
+        "price": "$27.00",
+        "tag": "Sale"
+    },
+    {
+        "id": 5,
+        "image": "/Images/product-5-1.webp",
+        "secondImage": "/Images/product-5-2.jpg",
+        "productname": "Shield Conditioner",
+        "price": "$27.00"
+    },
+    {
+        "id": 6,
+        "image": "/Images/product-6-1.webp",
+        "secondImage": "/Images/product-6-2.webp",
+        "productname": "Shield Conditioner",
+        "price": "$27.00"
+    },
+    {
+        "id": 7,
+        "image": "/Images/product-7-1.webp",
+        "secondImage": "/Images/product-7-2.webp",
+        "productname": "Shield Conditioner",
+        "price": "$27.00"
+        
+    },
+    {
+        "id": 8,
+        "image": "/Images/product-8-1.webp",
+        "secondImage": "/Images/product-8-2.webp",
+        "productname": "Shield Conditioner",
+        "price": "$27.00",
+        "tag": "Sale"
+    },
+    {
+        "id": 9,
+        "image": "/Images/product-9-1.webp",
+        "secondImage": "/Images/product-9-2.webp",
+        "productname": "Shield Conditioner",
+        "price": "$27.00",
+        "tag": "New"
+    },
+    {
+        "id": 10,
+        "image": "/Images/product-10-1.webp",
+        "secondImage": "/Images/product-10-2.webp",
+        "productname": "Shield Conditioner",
+        "price": "$27.00"
+    },
+    {
+        "id": 11,
+        "image": "/Images/product-11-1.webp",
+        "secondImage": "/Images/product-11-2.webp",
+        "productname": "Shield Conditioner",
+        "price": "$27.00",
+        "tag": "Sale"
+    },
+    {
+        "id": 12,
+        "image": "/Images/product-12-1.webp",
+        "secondImage": "/Images/product-12-2.webp",
+        "productname": "Shield Conditioner",
+        "price": "$27.00"
+        
+    },
+    {
+        "id": 13,
+        "image": "/Images/product-13-1.webp",
+        "secondImage": "/Images/product-13-2.webp",
+        "productname": "Shield Conditioner",
+        "price": "$27.00",
+        "tag": "Sale"
+    },
+    {
+        "id": 14,
+        "image": "/Images/product-14-1.webp",
+        "secondImage": "/Images/product-14-2.webp",
+        "productname": "Shield Conditioner",
+        "price": "$27.00"
+        
+    },
+    {
+        "id": 15,
+        "image": "/Images/product-15-1.webp",
+        "secondImage": "/Images/product-15-2.webp",
+        "productname": "Shield Conditioner",
+        "price": "$27.00",
+        "tag": "Sale"
+    }
+]
