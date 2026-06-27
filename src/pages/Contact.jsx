@@ -7,6 +7,7 @@ import {
   Container,
   Stack,
   TextField,
+  Button,
 } from "@mui/material";
 import LocationOnOutlinedIcon from "@mui/icons-material/LocationOnOutlined";
 import LocalPhoneOutlinedIcon from "@mui/icons-material/LocalPhoneOutlined";
@@ -169,9 +170,9 @@ const Contact = () => {
 
       <Stack my={9} >
         <Typography variant="h6"
-            sx={{textAlign: "center", fontSize: "26px"}}
+          sx={{ textAlign: "center", fontSize: "26px" }}
         >Send A Message</Typography>
-        <Stack direction={{ xs: 'column', sm: 'row' }} gap={2} sx={{marginTop: "25px"}}>
+        <Stack direction={{ xs: 'column', sm: 'row' }} gap={2} sx={{ marginTop: "25px" }}>
           <TextField fullWidth required id="name" placeholder="Your Name" />
           <TextField
             fullWidth
@@ -181,13 +182,36 @@ const Contact = () => {
             type="email"
           />
         </Stack>
-        <TextField sx={{marginTop: "15px"}}
+        <TextField sx={{ marginTop: "15px" }}
           fullWidth
           id="message-field"
           placeholder="Message"
           multiline
           rows={4}
         />
+        <Button
+          sx={{
+            px: 2,
+            py: 1.5,
+            mt: 4,
+            backgroundColor: "#222",
+            borderRadius: "7px",
+            boxShadow: "0px 4px 16px rgba(43, 52, 69, 0.1)",
+            color: "#fff",
+            transition: "0.6s",
+            width: "50%",
+            "&:hover": {
+              bgcolor: "#4e7661",
+              boxShadow: "0px 4px 16px rgba(43, 52, 69, 0.2)",
+              transition: "0.6s",
+            },
+          }}
+          variant="contained"
+        >
+          <Link to="/shop" style={{ textDecoration: "none", color: "#fff" }}>
+            Send Message
+          </Link>
+        </Button>
       </Stack>
     </Container>
   );

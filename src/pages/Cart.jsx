@@ -12,7 +12,7 @@ import { Link } from "react-router-dom";
 import Title from "../components/titleSec/Title";
 import { useShoppingCart } from "../context/ShoppingCartContext";
 import CartItem from "./CartItem";
-import ProductData from "/Product.json";
+import ProductData from "../../Product.json";
 
 const Cart = () => {
   const { cartItems, cartQuantity } = useShoppingCart();
@@ -41,17 +41,25 @@ const Cart = () => {
       <Title titel="Your Cart" subTitle="" />
 
       <Grid container spacing={2}>
-        <Grid size={{ xs: 6, md: 8 }}>
-          {cartItems.map((item) => (
-            <CartItem key={item.id} {...item} />
-          ))}
+        <Grid item xs={12} md={8}>
+          <Stack spacing={2}>
+            {cartItems.length ? (
+              cartItems.map((item) => (
+                <CartItem key={item.id} {...item} />
+              ))
+            ) : (
+              <Typography variant="body1">Your cart is empty.</Typography>
+            )}
+          </Stack>
         </Grid>
-        <Grid size={{ xs: 6, md: 4 }} pl={2}>
+        <Grid item xs={12} md={4} pl={{ xs: 0, md: 2 }}>
           <Box
             sx={{
               border: "1px solid #000",
               p: "20px",
               borderRadius: "5px",
+              position: { md: "sticky" },
+              top: { md: 96 },
             }}
           >
             <Box
@@ -74,7 +82,7 @@ const Cart = () => {
               <Typography
                 variant="body1"
                 sx={{
-                  fontSize: "11x",
+                  fontSize: "11px",
                   color: "#444343ff",
                 }}
               >
@@ -83,7 +91,7 @@ const Cart = () => {
               <Typography
                 variant="body1"
                 sx={{
-                  fontSize: "11x",
+                  fontSize: "11px",
                 }}
               >
                 {cartQuantity}
@@ -93,7 +101,7 @@ const Cart = () => {
               <Typography
                 variant="body1"
                 sx={{
-                  fontSize: "11x",
+                  fontSize: "11px",
                   color: "#444343ff",
                 }}
               >
@@ -102,10 +110,10 @@ const Cart = () => {
               <Typography
                 variant="body1"
                 sx={{
-                  fontSize: "11x",
+                  fontSize: "11px",
                 }}
               >
-                {totalPrice.toFixed(2)}
+                {`$${totalPrice.toFixed(2)}`}
               </Typography>
             </Stack>
             <Button
@@ -114,6 +122,7 @@ const Cart = () => {
                 background: "#000",
                 fontSize: "12px",
                 mt: "20px",
+                width: { xs: "100%", md: "auto" },
               }}
             >
               Proceed to Checkout

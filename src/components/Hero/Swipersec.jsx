@@ -10,11 +10,32 @@ import Box from "@mui/material/Box";
 import Typography from "@mui/material/Typography";
 import Stack from "@mui/material/Stack";
 import Button from "@mui/material/Button";
+
+// import hero1 from "../../assets/hero-bg-1.webp";
+// import hero2 from "../../assets/hero-bg-2.webp";
+// import hero3 from "../../assets/hero-bg-3.webp";
+
+// const mySlider = [
+//   { text: "MEN", link: hero1 },
+//   { text: "WOMEN", link: hero2 },
+//   { text: "WOMEN", link: hero3 },
+// ];
+import hero1 from "../../assets/hero-bg-1.webp";
+import hero2 from "../../assets/hero-bg-2.webp";
+import hero3 from "../../assets/hero-bg-3.webp";
+import { Link } from "react-router-dom";
+
+
 const mySlider = [
-  { text: "MEN", link: "src/assets/hero-bg-1.webp" },
-  { text: "WOMEN", link: "src/assets/hero-bg-2.webp" },
-  { text: "WOMEN", link: "src/assets/hero-bg-3.webp" },
+  { text: "MEN", link: hero1 },
+  { text: "WOMEN", link: hero2 },
+  { text: "WOMEN", link: hero3 },
 ];
+// const mySlider = [
+//   { text: "MEN", link: "/src/assets/hero-bg-1.webp" },
+//   { text: "WOMEN", link: "/src/assets/hero-bg-2.webp" },
+//   { text: "WOMEN", link: "/src/assets/hero-bg-3.webp" },
+// ];
 const Swipersec = () => {
   return (
     <Box sx={{ pt: 2, mt: 4.5, display: "flex", alignItems: "center", gap: 2 }}>
@@ -33,7 +54,18 @@ const Swipersec = () => {
           return (
             <SwiperSlide key={index} className="parent-slider hero-wrap">
               <label htmlFor=""></label>
-              <img src={item.link} alt="" />
+              <Box
+                component="img"
+                src={item.link}
+                alt=""
+                sx={{
+                  width: "100%",
+                  height: { xs: "220px", sm: "340px", md: "520px" },
+                  objectFit: "cover",
+                  display: "block",
+                  borderRadius: { xs: 1, md: 0 },
+                }}
+              />
               <Box
                 sx={{
                   position: "absolute",
@@ -75,7 +107,7 @@ const Swipersec = () => {
 
                 <Stack
                   sx={{
-                    justifyContent: { xs: "center", sm: "left" },
+                    justifyContent: { xs: "center", sm: "flex-start" },
                   }}
                   direction={"row"}
                   alignItems={"center"}
@@ -126,7 +158,9 @@ const Swipersec = () => {
                   }}
                   variant="contained"
                 >
-                  shop now
+                  <Link to={"/shop"} style={{ color: "#fff", textDecoration: "none" }}>
+                    SHOP NOW
+                  </Link>
                 </Button>
               </Box>
             </SwiperSlide>

@@ -51,7 +51,17 @@ function Header(props) {
         {navItems.map((item) => (
           <ListItem key={item.link} disablePadding>
             <ListItemButton sx={{ textAlign: "center" }}>
-              <ListItemText primary={item.page} />
+              {/* <ListItemText primary={item.page} /> */}
+              <Link to={item.link}>
+                  <Typography
+                    sx={{
+                      color: "#000000a6",
+                      textDecoration: "none",
+                    }}
+                  >
+                    {item.page}
+                  </Typography>
+                </Link>
             </ListItemButton>
           </ListItem>
         ))}
@@ -61,42 +71,6 @@ function Header(props) {
 
   // const container =window !== undefined ? () => window().document.body : undefined;
   const container = windowProp ? () => windowProp().document.body : undefined;
-
-  // const [cartCount, setCartCount] = useState(0);
-  // const [wishlistCount, setWishlistCount] = useState(0);
-
-  // const updatedCounts = () => {
-  //   const cart = JSON.parse(localStorage.getItem("cart")) || [];
-  //   const wishlist = JSON.parse(localStorage.getItem("wishlist")) || [];
-
-  //   const totalCartItems = cart.reduce(
-  //     (acc, item) => acc + (item.quantity || 1),
-  //     0
-  //   );
-  //   setCartCount(totalCartItems);
-  //   setWishlistCount(wishlist.length);
-  // };
-
-  // useEffect(() => {
-  //   const handleCartUpdate = () => updatedCounts();
-  //   const handleWishlistUpdate = () => updatedCounts();
-
-  //   window.addEventListener("cartUpdate", handleCartUpdate);
-  //   window.addEventListener("wishlistUpdate", handleWishlistUpdate);
-
-  //   const onStorageChange = (e) => {
-  //     if (e.key === "cart" || e.key === "wishlist") {
-  //       updatedCounts();
-  //     }
-  //   };
-  //   window.addEventListener("storage", onStorageChange);
-
-  //   return () => {
-  //     window.removeEventListener("cartUpdate", handleCartUpdate);
-  //     window.removeEventListener("wishlistUpdate", handleWishlistUpdate);
-  //     window.removeEventListener("storage", onStorageChange);
-  //   };
-  // }, []);
 
   const {cartQuantity} = useShoppingCart()
     const {favoriteQuantity} = useMyFavorite()

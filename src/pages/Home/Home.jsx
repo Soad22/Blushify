@@ -13,7 +13,7 @@ const Home = () => {
         <div>
             <Hero />
             <Product />
-            <Banner />
+            <Banner />                      
             <Service /> 
             <Brand />
             <FavouriteBeauty />
